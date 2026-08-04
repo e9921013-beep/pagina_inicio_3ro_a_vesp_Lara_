@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Mueblería</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!--================ NAVBAR ================-->
+
+<header>
+
+  <div class="logo">
+    <img src="Logo_Carlos_Lara.png" alt="Logo de la empresa">
+</div>
+    <nav>
+
+        <ul>
+
+            <li><a href="#">Inicio</a></li>
+
+            <li><a href="#">Productos</a></li>
+
+            <li><a href="#">Servicios</a></li>
+
+            <li><a href="#">Premios</a></li>
+
+            <li><a href="#">Oferta</a></li>
+
+            <li><a href="#">Comunidad</a></li>
+
+            <li><a href="#">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="iconos">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+    </div>
+
+</header>
+
+
+
+
+
+<!--================ SLIDER ================-->
+
+<section class="slider">
+
+    <div class="slides">
+
+        <div class="slide">
+            <img src="Camisa1.jpg">
+        </div>
+
+        <div class="slide">
+            <img src="Camisa2.avif">
+        </div>
+
+        <div class="slide">
+            <img src="Camisa3.jfif">
+        </div>
+
+        <div class="slide">
+            <img src="Camisa4.webp">
+        </div>
+
+    </div>
+
+    <button class="prev">&#10094;</button>
+
+    <button class="next">&#10095;</button>
+
+    <div class="dots">
+
+        <span class="dot active"></span>
+
+        <span class="dot"></span>
+
+        <span class="dot"></span>
+
+        <span class="dot"></span>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!--================ PRODUCTOS ================-->
+
+<section class="productos">
+
+<h1>Nuestros Productos</h1>
+
+<div class="contenedor-productos">
+
+
+
+
+<div class="producto">
+
+<img src="seleccion.png">
+
+<h2>Selección Ecuatoriana</h2>
+<p class="precio">$49.00</p>
+
+<button>Agregar al carrito</button>
+
+</div>
+
+
+
+
+<div class="producto">
+
+<img src="Liga_pro.webp">
+
+<h2>Camisas Liga pro</h2>
+
+<p class="precio">$36.99</p>
+
+<button>Agregar al carrito</button>
+
+</div>
+
+
+
+
+
+<div class="producto">
+
+<img src="La_liga.png">
+
+<h2>Camisas La Liga</h2>
+
+<p class="precio">$59.99</p>
+
+<button>Agregar al carrito</button>
+
+</div>
+
+
+
+
+
+
+<div class="producto">
+
+<img src="Premier_League.webp">
+
+<h2>Camisas Premier League</h2>
+
+<p class="precio">$65.99</p>
+
+<button>Agregar al carrito</button>
+
+</div>
+
+
+
+
+
+
+<!--=========== VENTANA ZOOM ===========-->
+
+<div id="overlay">
+
+<div class="zoom">
+
+<span class="cerrar">&times;</span>
+
+<img id="imagenZoom">
+
+<h2 id="tituloZoom"></h2>
+
+<p id="precioZoom"></p>
+
+<button>Agregar al carrito</button>
+
+</div>
+
+</div>
+
+</section>
+</body>
+</html>
